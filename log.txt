@@ -1,0 +1,5 @@
+CONNECTED HankGreen
+HankGreen VOTE 1 2 2
+HankGreen VOTE 2 3 6
+HankGreen STATS 6
+HankGreen LOGOUT
